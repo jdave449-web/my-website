@@ -1,0 +1,40 @@
+.menu-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  text-align: center;
+  padding: 40px;
+  text-align: center;
+  padding: 40px;
+}
+
+.menu-section h2 {
+  margin-bottom: 20px;
+  color: rgb(237, 200, 229);
+  font-size: 26px;
+}
+
+.menu-item {
+  display: inline-block;
+  width: 250px;
+  margin: 15px;
+  background: #fff3e0;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+}
+
+.menu-item:hover {
+  transform: scale(1.05);
+}
+.menu-item img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.menu-item p {
+  margin-top: 10px;
+  font-size: 14px;
+}
